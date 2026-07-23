@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://px40j7d82jl1"]
+
+[ext_resource type="Script" uid="uid://doyyv62mg0auc" path="res://BaseScenes/BaseLevel/base_level.gd" id="1_4uel4"]
+[ext_resource type="TileSet" uid="uid://d16m2br56aiqt" path="res://BaseScenes/BaseLevel/TileSet.tres" id="2_ki00o"]
+[ext_resource type="Script" uid="uid://bueia0wrmih0" path="res://BaseScenes/BaseLevel/hollowgram.gd" id="3_4uel4"]
+
+[node name="BaseLevel" type="Node2D" unique_id=1281325452]
+script = ExtResource("1_4uel4")
+
+[node name="Terrain" type="TileMapLayer" parent="." unique_id=1635947192]
+tile_set = ExtResource("2_ki00o")
+
+[node name="Structres" type="TileMapLayer" parent="." unique_id=1912794088]
+y_sort_enabled = true
+tile_set = ExtResource("2_ki00o")
+
+[node name="Hollowgram" type="TileMapLayer" parent="." unique_id=1938760679]
+modulate = Color(0.70980394, 0.21568628, 0.25882354, 0.5882353)
+tile_map_data = PackedByteArray(0, 0, 2, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0)
+tile_set = ExtResource("2_ki00o")
+script = ExtResource("3_4uel4")

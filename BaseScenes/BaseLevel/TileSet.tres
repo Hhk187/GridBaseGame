@@ -1,0 +1,25 @@
+[gd_resource type="TileSet" format=3 uid="uid://d16m2br56aiqt"]
+
+[ext_resource type="Texture2D" uid="uid://k4aow23qlbxl" path="res://Assets/Asprite/TileMap.png" id="1_c6gge"]
+[ext_resource type="Texture2D" uid="uid://bu1w6r17b34w0" path="res://Assets/Asprite/TileMapBuildings.png" id="2_4ibcv"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ki00o"]
+resource_name = "Terrain"
+texture = ExtResource("1_c6gge")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4uel4"]
+resource_name = "Structres"
+texture = ExtResource("2_4ibcv")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(16, 16)
+
+[resource]
+tile_size = Vector2i(32, 32)
+sources/0 = SubResource("TileSetAtlasSource_ki00o")
+sources/1 = SubResource("TileSetAtlasSource_4uel4")
