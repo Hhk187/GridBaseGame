@@ -15,6 +15,10 @@ run/main_scene="uid://bpmyd1gw5t0f4"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+GameController="*uid://u5k5g0k7a001"
+
 [display]
 
 window/stretch/mode="canvas_items"

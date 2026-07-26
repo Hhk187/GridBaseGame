@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dv6hyp5k2rt1m"]
+
+[ext_resource type="Texture2D" uid="uid://nkxj183mnmhc" path="res://icon.svg" id="1_dorav"]
+[ext_resource type="Script" uid="uid://0esjkmyeb7w7" path="res://Scenes/Entities/Peasant/peasant.gd" id="2_iugmq"]
+
+[node name="Icon" type="Sprite2D" unique_id=1678960505]
+scale = Vector2(0.1875, 0.1875)
+texture = ExtResource("1_dorav")
+script = ExtResource("2_iugmq")
+
+[node name="Timer" type="Timer" parent="." unique_id=1031281994]
+wait_time = 0.1
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

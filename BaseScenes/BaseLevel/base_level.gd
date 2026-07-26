@@ -11,13 +11,13 @@ extends Node2D
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	var map_coord := structres.local_to_map(get_global_mouse_position())
-	hollowgram.preview(map_coord, Vector2i.ZERO)
+	hollowgram.preview(map_coord, Vector2i(GameController.mouse_structre_selected, 0))
 	hollowgram.set_color(
 		Hollowgram.RED if is_overlap_structre(map_coord) else Hollowgram.BLUE
 			)
 	
-	if Input.is_action_just_pressed("play_place"):
-		structres.set_cell(map_coord, 1, Vector2i.ZERO)
+	if Input.is_action_pressed("play_place"):
+		structres.set_cell(map_coord, 1, Vector2i(GameController.mouse_structre_selected, 0))
 
 
 

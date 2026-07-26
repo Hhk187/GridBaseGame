@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://hwsn3mh4l8fl"]
+
+[ext_resource type="Script" uid="uid://bnl7mr3by6nyy" path="res://UI/Gameplay/gameplay.gd" id="1_e05wp"]
+[ext_resource type="Texture2D" uid="uid://bu1w6r17b34w0" path="res://Assets/Asprite/TileMapBuildings.png" id="1_ue5jy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e05wp"]
+atlas = ExtResource("1_ue5jy")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_e05wp"]
+load_path = "res://.godot/imported/TileMapBuildings.png-5263796037ee9d2f974982d921293e62.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g4v7s"]
+atlas = SubResource("CompressedTexture2D_e05wp")
+region = Rect2(64, 0, 64, 64)
+
+[node name="Gameplay" type="Control" unique_id=1237591896]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_e05wp")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1837792988]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 240.0
+offset_top = -68.0
+offset_right = -240.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer" unique_id=583911831]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/PanelContainer" unique_id=462077639]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer" unique_id=800166784]
+layout_mode = 2
+
+[node name="House" type="Button" parent="CenterContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=271310329]
+layout_mode = 2
+icon = SubResource("AtlasTexture_e05wp")
+
+[node name="Bonefire" type="Button" parent="CenterContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=1863958430]
+layout_mode = 2
+icon = SubResource("AtlasTexture_g4v7s")

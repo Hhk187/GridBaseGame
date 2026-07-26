@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://t5aug04voa8j"]
+
+[ext_resource type="Script" uid="uid://u5k5g0k7a001" path="res://Singlton/game_controller.gd" id="1_ewvc0"]
+
+[node name="GameController" type="Node" unique_id=2137741685]
+script = ExtResource("1_ewvc0")
